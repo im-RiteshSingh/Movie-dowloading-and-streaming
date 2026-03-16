@@ -5,8 +5,8 @@
 ### 1. Clone the Repository
 Clone the project to your local machine:
 ```bash
-git clone https://github.com/Ambrish5211/SACRED-HEARTS.git
-cd SACRED_HEARTS
+git clone https://github.com/im-RiteshSingh/Movie-dowloading-and-streaming.git
+cd Movie-downloading-and-streaming
 ```
 
 ### 2. Set Up Environment Variables
